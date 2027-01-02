@@ -15,81 +15,82 @@
       <p>本檔案說明版面怎麼分區、字級與色彩怎麼訂、面板怎麼編排、操作怎麼走，以及每個部分改過哪幾版。</p>
     </div>
   </div>
-  <figure class="full"><img src="img/cover.jpg" alt="遊戲標題畫面：左側是標誌與兩顆按鈕，右側是破牆與紅月" width="1920" height="1080"></figure>
+  <figure class="full"><img src="img/tl_title_now.jpg" alt="遊戲標題畫面：左側是標誌與三顆按鈕，右側是破牆與紅月" width="1600" height="858"></figure>
   <nav class="g toc" aria-label="目錄">
     <a href="#hud"><b>主畫面</b><span>資訊層級與狀態</span></a>
     <a href="#rules"><b>規則</b><span>字級、色彩、鐵框</span></a>
     <a href="#panels"><b>面板</b><span>五種資料，五種排法</span></a>
     <a href="#demo"><b>實機</b><span>開面板、多窗並用</span></a>
     <a href="#flow"><b>流程</b><span>從撿到裝備到嵌好鐵印</span></a>
-    <a href="#versions"><b>迭代</b><span>九組改版對照</span></a>
+    <a href="#versions"><b>迭代</b><span>從草圖到現在</span></a>
+    <a href="#recent"><b>近期</b><span>改版前後對比</span></a>
   </nav>
 </header>
 
 <main>
 <section id="hud">
   <div class="g head"><h2>主畫面：常看的放在固定位置</h2>
-  <p>戰鬥時視線停在畫面中央的角色身上。中央完全不放介面；越急的資訊離中央越近、面積越大。</p></div>
+  <p>戰鬥時視線停在畫面中央的角色身上。中央只留角色頭上的名字與細血條，不想看可以在設定關掉；其他資訊都放在四周，越急的面積越大。</p></div>
   <figure class="full anno">
-    <div class="shot"><img src="img/hud.jpg" alt="主畫面標註圖" width="1920" height="1080">
+    <div class="shot"><img src="img/tl_hud_now.jpg" alt="主畫面標註圖" width="1600" height="900">
     <svg viewBox="0 0 1920 1080" aria-hidden="true">
-      <g class="box"><rect x="22" y="785" width="228" height="262"/><rect x="266" y="932" width="140" height="124"/><rect x="546" y="950" width="830" height="74"/><rect x="556" y="1028" width="810" height="20"/><rect x="1572" y="14" width="328" height="374"/><rect x="1612" y="394" width="248" height="58"/><rect x="1668" y="1000" width="244" height="66"/></g>
-      <g class="pin"><g transform="translate(136 752)"><circle r="30"/><text>1</text></g><g transform="translate(336 898)"><circle r="30"/><text>2</text></g><g transform="translate(960 916)"><circle r="30"/><text>3</text></g><g transform="translate(1410 1038)"><circle r="30"/><text>4</text></g><g transform="translate(1536 200)"><circle r="30"/><text>5</text></g><g transform="translate(1576 424)"><circle r="30"/><text>6</text></g><g transform="translate(1790 966)"><circle r="30"/><text>7</text></g></g>
+      <g class="box"><rect x="22" y="785" width="228" height="262"/><rect x="266" y="932" width="140" height="124"/><rect x="546" y="950" width="830" height="74"/><rect x="556" y="1028" width="810" height="20"/><rect x="1572" y="14" width="328" height="374"/><rect x="1612" y="394" width="248" height="58"/><rect x="1604" y="932" width="312" height="140"/></g>
+      <g class="pin"><g transform="translate(136 752)"><circle r="30"/><text>1</text></g><g transform="translate(336 898)"><circle r="30"/><text>2</text></g><g transform="translate(960 916)"><circle r="30"/><text>3</text></g><g transform="translate(1410 1038)"><circle r="30"/><text>4</text></g><g transform="translate(1536 200)"><circle r="30"/><text>5</text></g><g transform="translate(1576 424)"><circle r="30"/><text>6</text></g><g transform="translate(1760 892)"><circle r="30"/><text>7</text></g></g>
     </svg></div>
     <ol class="keys">
       <li><b>命燈與靈燈</b>生命與法力。做成油燈，燈油高度就是剩餘比例，數字壓在燈座上。</li>
       <li><b>頭像與等級</b>下牌是角色等級 100，右側紫牌是滿級後的巔峰等級。</li>
       <li><b>燈油與技能</b>右鍵主技能的格子最大；QWERT 與 ASDFG 各成一組，對應左手的兩排鍵。</li>
       <li><b>經驗條</b>最不急的資訊，所以最細，嵌在底座裡。</li>
-      <li><b>小地圖</b>圓形、直徑 320，只畫輪廓、出口與重要人物。</li>
+      <li><b>小地圖</b>圓形、直徑 320，只畫輪廓、出口、重要人物和附近的怪，不畫地面細節。</li>
       <li><b>地名與目標</b>掛在小地圖下方，回答「我在哪、要去哪」。</li>
-      <li><b>功能鈕</b>背包、帳冊、地圖、系統。角落標出快捷鍵。</li>
+      <li><b>功能鈕</b>九顆分兩排。上排是技能、守夜盤、掉落盤、成就；下排是角色屬性、背包、收集簿、世界地圖、系統。角落標出快捷鍵，改了按鍵，標示也跟著換。</li>
     </ol>
   </figure>
 
   <div class="g two rev">
-    <h3>三層明度，三種急迫</h3><figure class="s7" style="--r:1.778"><svg class="wire" viewBox="0 0 1920 1080" role="img" aria-label="主畫面分區示意圖，中央留空">
+    <h3>三層明度，三種急迫</h3><figure class="s7" style="--r:1.778"><svg class="wire" viewBox="0 0 1920 1080" role="img" aria-label="主畫面分區示意圖，中央只有角色名牌">
       <rect class="bg" width="1920" height="1080"/>
       <g class="col"><path d="M160 0V1080M320 0V1080M480 0V1080M640 0V1080M800 0V1080M960 0V1080M1120 0V1080M1280 0V1080M1440 0V1080M1600 0V1080M1760 0V1080"/></g>
-      <ellipse class="eye" cx="960" cy="500" rx="560" ry="330"/><text class="big" x="960" y="490">戰場</text><text x="960" y="560">不放常駐介面</text>
+      <ellipse class="eye" cx="960" cy="500" rx="560" ry="330"/><text class="big" x="960" y="490">戰場</text><text x="960" y="560">只有角色頭上的名牌</text>
       <g class="a1"><rect x="22" y="785" width="228" height="262"/><rect x="546" y="950" width="830" height="100"/></g>
       <g class="a2"><rect x="560" y="800" width="800" height="146"/><circle cx="1736" cy="226" r="158"/></g>
-      <g class="a3"><rect x="266" y="932" width="140" height="124"/><rect x="1612" y="394" width="248" height="58"/><rect x="1668" y="1000" width="244" height="66"/></g>
+      <g class="a3"><rect x="266" y="932" width="140" height="124"/><rect x="1612" y="394" width="248" height="58"/><rect x="1604" y="932" width="312" height="140"/></g>
       <text class="w" x="136" y="930">生存</text><text class="w" x="960" y="1016">行動</text><text class="w" x="960" y="886">增益 / 減益</text><text class="w" x="1736" y="240">方位</text>
     </svg></figure>
     <div class="s5 txt">
       <ul class="legend"><li class="l1"><b>隨時要看</b>生命、法力、技能是否可用</li><li class="l2"><b>偶爾要看</b>增益剩幾秒、敵人在哪個方向</li><li class="l3"><b>想到才看</b>等級、地名、功能鈕</li></ul>
-      <p>底座整體置中在 x 558 到 1362，燈與頭像留在左下角，用一條貼底的矮鐵樑把它們串起來。這樣看得出是同一組東西，又不會用一整條橫框把畫面切成兩半。</p></div>
+      <p>技能列整體置中，格子排在 x 558 到 1362，燈與頭像留在左下角，用一條貼底的矮鐵樑把它們串起來。這樣看得出是同一組東西，又不會用一整條橫框把畫面切成兩半。</p></div>
   </div>
 
   <div class="g stack">
     <figure class="side lamp"><div><img src="img/lamp_full.jpg" alt="燈油全滿" width="410" height="300"><img src="img/lamp_low.jpg" alt="燈油剩約四分之一" width="410" height="300"></div>
       <figcaption>上：滿血 1506。下：測試畫面，命燈 397。油面下降是第一眼的訊號，數字是第二眼的確認。</figcaption></figure>
-    <figure class="side states-fig"><img src="img/states.jpg" alt="技能列的冷卻、靈燈不足、未解鎖狀態與三排增益" width="840" height="290">
-      <figcaption>技能格的壓力測試畫面（數值是測試塞的假資料），同時出現所有狀態。</figcaption>
-      <dl class="states"><div><dt>冷卻中</dt><dd>65% 黑罩順時針掃過，中間寫秒數</dd></div><div><dt>靈燈不足</dt><dd>圖示轉暗，罩一層冷藍</dd></div><div><dt>未解鎖</dt><dd>交叉鐵條加小鎖，右下寫解鎖等級</dd></div><div><dt>按下</dt><dd>縮到 94%，內圈亮起暖色細線</dd></div><div><dt>增益太多</dt><dd>超過一排就收成「+5」</dd></div></dl></figure>
+    <figure class="side states-fig"><img src="img/states.jpg" alt="技能列的冷卻、靈燈不足、未解鎖狀態，以及增益與減益圖示" width="840" height="290">
+      <figcaption>技能格的壓力測試畫面（數值是測試塞的假資料），同時出現主要的幾種狀態。</figcaption>
+      <dl class="states"><div><dt>冷卻中</dt><dd>65% 黑罩順時針掃過，中間寫秒數</dd></div><div><dt>靈燈不足</dt><dd>圖示轉暗，罩一層冷藍</dd></div><div><dt>未解鎖</dt><dd>交叉鐵條加小鎖，右下寫解鎖等級</dd></div><div><dt>按下</dt><dd>縮到 94%，內圈亮起暖色細線</dd></div><div><dt>效果太多</dt><dd>增益最多兩排、減益一排，再多就收成「+5」</dd></div></dl></figure>
   </div>
 
   <div class="g ratios"><h3 class="s12">換了螢幕比例，角落的東西仍貼著角落</h3>
-    <figure class="ratio" style="--r:1.333"><img src="img/r43.jpg" alt="4:3 螢幕" width="700" height="525"><figcaption>4:3</figcaption></figure>
-    <figure class="ratio" style="--r:1.779"><img src="img/r169.jpg" alt="16:9 螢幕" width="900" height="506"><figcaption>16:9</figcaption></figure>
-    <figure class="ratio" style="--r:2.371"><img src="img/r219.jpg" alt="21:9 螢幕" width="1100" height="464"><figcaption>21:9</figcaption></figure></div>
+    <figure class="ratio" style="--r:1.333"><img src="img/r43_0102.jpg" alt="4:3 螢幕" width="700" height="525"><figcaption>4:3</figcaption></figure>
+    <figure class="ratio" style="--r:1.779"><img src="img/r169_0102.jpg" alt="16:9 螢幕" width="900" height="506"><figcaption>16:9</figcaption></figure>
+    <figure class="ratio" style="--r:2.371"><img src="img/r219_0102.jpg" alt="21:9 螢幕" width="1100" height="464"><figcaption>21:9</figcaption></figure></div>
 </section>
 
 <section id="rules">
-  <div class="g head"><h2>規則：先訂好，再畫每一個視窗</h2><p>所有畫面都從同一支程式 <code>UITheme.cs</code> 取字級、色彩與間距，原則上不各自填數字。以下是目前程式裡的實際值。</p></div>
+  <div class="g head"><h2>規則：先訂好，再畫每一個視窗</h2><p>字級、色彩與間距的基準都寫在同一支程式 <code>UITheme.cs</code>，新面板先從這裡取值，少數地方再依空間微調。</p></div>
   <div class="g two">
-    <h3>四級字，一套字型</h3><div class="s7 type"><p style="font-size:28px;font-weight:700">守夜盤 珠寶匠 收集簿<i>28 粗體，面板名稱</i></p><p style="font-size:22px;font-weight:700">命燈與靈燈 目前加成<i>22 粗體，區段標題</i></p><p style="font-size:16px">對 3.4m 內 150° 扇形的敵人造成物理傷害<i>16，內文與屬性</i></p><p style="font-size:14px">拖曳移動，滾輪縮放，右鍵撤掉<i>14，最小字級</i></p></div>
+    <h3>四級字，一套字型</h3><div class="s7 type"><p style="font-size:28px;font-weight:700">守夜盤 珠寶匠 收集簿<i>28 粗體，面板名稱</i></p><p style="font-size:22px;font-weight:700">方案 1　特霍姆(城鎮)<i>22 粗體，方案名稱與地名</i></p><p style="font-size:16px">移動速度 127%　暴擊傷害 247%<i>16，屬性與內文</i></p><p style="font-size:14px">拖曳移動，滾輪縮放，右鍵撤掉<i>14，說明小字</i></p></div>
     <div class="s5 txt"><p>早期混用宋體、楷體與黑體，小字又小於 14。後來全部改成思源黑體，標題與數字用粗體。</p><p>間距都是 8 的倍數：物品格 48、格距 8、內距 16。數字破萬會壓縮成「27.32萬」，欄寬才不會被撐開。</p></div>
   </div>
   <div class="g two">
-    <h3>底色很暗，顏色只負責傳話</h3><div class="s7"><div class="sw"><div style="--c:#171A21"><b>面板底</b>#171A21</div><div style="--c:#2E333D"><b>鐵</b>#2E333D</div><div style="--c:#E9E1CF" class="d"><b>主要文字</b>#E9E1CF</div><div style="--c:#A69E8C" class="d"><b>次要文字</b>#A69E8C</div><div style="--c:#8BD488" class="d"><b>提升</b>#8BD488</div><div style="--c:#F27E73" class="d"><b>降低</b>#F27E73</div></div>
-    <div class="sw r"><div style="--c:#D0D0D0" class="d"><b>普通</b>#D0D0D0</div><div style="--c:#7E9BFF" class="d"><b>魔法</b>#7E9BFF</div><div style="--c:#E8CF5A" class="d"><b>稀有</b>#E8CF5A</div><div style="--c:#EC8F42" class="d"><b>傳奇</b>#EC8F42</div></div></div>
-    <div class="s5 txt"><p>框與底都是低彩度的鐵，綠與紅只表示變好或變差，橘與黃只表示稀有度。玩家看到顏色就知道有事，不必先讀字。</p></div>
+    <h3>底色很暗，顏色只負責傳話</h3><div class="s7"><div class="sw"><div style="--c:#151413"><b>面板底</b>#151413</div><div style="--c:#2E333D"><b>鐵</b>#2E333D</div><div style="--c:#E9E1CF" class="d"><b>主要文字</b>#E9E1CF</div><div style="--c:#A69E8C" class="d"><b>次要文字</b>#A69E8C</div><div style="--c:#8BD488" class="d"><b>提升</b>#8BD488</div><div style="--c:#F27E73" class="d"><b>降低</b>#F27E73</div></div>
+    <div class="sw r"><div style="--c:#D0D0D0" class="d"><b>普通</b>#D0D0D0</div><div style="--c:#7E9BFF" class="d"><b>魔法</b>#7E9BFF</div><div style="--c:#E9E48C" class="d"><b>稀有</b>#E9E48C</div><div style="--c:#EC8F42" class="d"><b>傳奇</b>#EC8F42</div></div></div>
+    <div class="s5 txt"><p>框與底都是低彩度的鐵。綠與紅表示變好或變差，物品名稱的藍、黃、橘表示稀有度。玩家看到顏色就知道有事，不必先讀字。</p></div>
   </div>
   <div class="g two gold">
-    <h3>金色留給「現在按得下去」</h3><div class="s7 demo"><button type="button">換上並嵌入</button><button type="button">稍後</button><span>把滑鼠移上去，或用 Tab 鍵選到它</span></div>
-    <div class="s5 txt"><p>按鈕平常是鐵灰色，滑鼠指到才亮金線。如果每個框都鑲金，金色就不再代表任何事。上面兩顆是用網頁重現的規則，這一頁的目錄也照同一條規則做。</p><p>頂端與小地圖的地名、選中的技能卡，是刻意保留的金色。</p></div>
+    <h3>金色留給「現在按得下去」</h3><div class="s7 demo"><button type="button">嵌入</button><button type="button">稍後</button><span>把滑鼠移上去，或用 Tab 鍵選到它</span></div>
+    <div class="s5 txt"><p>按鈕平常是鐵灰色，滑鼠指到才亮金線。如果每個框都鑲金，金色就不再代表任何事。上面兩顆是用網頁重現的規則，這一頁的目錄也照同一條規則做。</p><p>進入新區域時頂端的地名、選中的技能卡，是刻意保留的金色。</p></div>
   </div>
   <div class="g two">
     <h3>同一塊鐵</h3><figure class="s7" style="--r:2.3"><div class="fr"><img src="img/frames_1.jpg" alt="改前的亮金細框素材" width="1030" height="145"><img src="img/frames_2.jpg" alt="改後的鏽黑鐵框素材" width="1030" height="270"></div><figcaption>按鈕、說明框、欄位與物品格的素材。上排是改前的亮金框，下排是改後的鏽黑鐵。</figcaption></figure>
@@ -99,15 +100,15 @@
 
 <section id="panels">
   <div class="g head"><h2>面板：不同的資料，用不同的排法</h2><p>五個面板共用同一個框，內部結構依「玩家打開它要做什麼決定」來排。</p></div>
-  <article class="g two"><h3>背包：比較</h3><figure class="s8 anno" style="--r:1.705"><div class="shot"><img src="img/p_bag.jpg" alt="背包、材料欄與傳奇裝備說明框" width="1500" height="880"><svg viewBox="0 0 1500 880" aria-hidden="true"><g class="pin"><g transform="translate(60 40)"><circle r="26"/><text>1</text></g><g transform="translate(700 90)"><circle r="26"/><text>2</text></g><g transform="translate(1440 180)"><circle r="26"/><text>3</text></g><g transform="translate(1440 460)"><circle r="26"/><text>4</text></g></g></svg></div></figure>
-    <div class="s4 txt"><ol class="keys c1"><li>說明框頂端是稀有度色帶，傳奇效果另外框起來，一眼就分得出「數值」和「特殊能力」。</li><li>材料獨立成一欄，只放圖示與數字。</li><li>上半是身上的裝備，位置照人體排：頭在上、鞋在下、武器與副手在兩側。</li><li>下半是 8 × 5 的物品格，底色就是稀有度。</li></ol></div></article>
-  <article class="g two rev"><h3>技能：挑選</h3><figure class="s7" style="--r:1.187"><img src="img/p_skills.jpg" alt="技能面板" width="1080" height="910"></figure>
+  <article class="g two"><h3>背包：比較</h3><figure class="s8 anno" style="--r:1.705"><div class="shot"><img src="img/p_bag_0102.jpg" alt="背包、材料欄與傳奇裝備說明框" width="1500" height="880"><svg viewBox="0 0 1500 880" aria-hidden="true"><g class="pin"><g transform="translate(60 40)"><circle r="26"/><text>1</text></g><g transform="translate(700 90)"><circle r="26"/><text>2</text></g><g transform="translate(1440 180)"><circle r="26"/><text>3</text></g><g transform="translate(1440 460)"><circle r="26"/><text>4</text></g></g></svg></div></figure>
+    <div class="s4 txt"><ol class="keys c1"><li>說明框頂端是稀有度色帶，傳奇效果另外框起來，一眼就分得出「數值」和「特殊能力」。</li><li>材料獨立成一欄，只放圖示與數字。</li><li>上半是身上的裝備，位置照人體排：頭在上、鞋在下、武器與副手在兩側。</li><li>下半是 8 × 5 的物品格，稀有度看左上角的小記號：魔法是圓、稀有是方、傳奇是三角，顏色也不同。</li></ol></div></article>
+  <article class="g two rev"><h3>技能：挑選</h3><figure class="s7" style="--r:1.186"><img src="img/p_skills.jpg" alt="技能面板" width="1060" height="894"></figure>
     <div class="s5 txt"><p>左欄是清單，右上是選中的招式，右下三張直卡是專精變種。閱讀方向由左到右、由上到下，和做決定的順序相同：先挑招，再看數值，最後選變種。</p><p>右上角小字「核心、位移、終極」用顏色分類，找位移技能時不用逐行讀名稱。</p></div></article>
-  <article class="g two"><h3>守夜盤：規劃</h3><figure class="s8" style="--r:1.654"><img src="img/p_disk.jpg" alt="守夜盤：左側是玫瑰窗造型的天賦盤，右欄是各路徑進度與目前加成" width="1720" height="1040"></figure>
+  <article class="g two"><h3>守夜盤：規劃</h3><figure class="s8" style="--r:1.639"><img src="img/p_disk.jpg" alt="守夜盤：左側是玫瑰窗造型的天賦盤，右欄是各路徑進度與目前加成" width="1672" height="1020"></figure>
     <div class="s4 txt"><p>210 個節點（含中心）排成教堂的玫瑰窗。十一條路徑是十一片花瓣，可用點數有上限，只能挑幾系發展；看哪幾片花瓣亮著，不看數字也知道自己偏向哪一系。</p><p>右欄平時列出各路徑的進度，下面是目前加成的合計，點數投在哪裡一眼可見。指到節點時，上半換成該節點的說明，花費寫在效果前面，長內容不會把它擠掉；「目前加成」的位置固定，版面不會跳。下方常駐確認列，點選只是預覽，按「確認」才花費。</p></div></article>
-  <article class="g two rev"><h3>收集簿：進度</h3><figure class="s7" style="--r:1.27"><img src="img/p_book.jpg" alt="收集簿" width="1270" height="1000"></figure>
-    <div class="s5 txt"><p>還沒拿到的項目留下剪影與問號，讓人知道缺了什麼，但不透露內容。分頁標籤直接寫「68 / 188」，不必點進去才知道進度。</p><p>左邊是收集，右邊是收集換來的加成，把「為什麼要收集」放在同一個畫面。</p></div></article>
-  <article class="g two"><h3>角色屬性：查閱</h3><figure class="s5" style="--r:.733"><img src="img/p_stats.jpg" alt="角色屬性面板" width="660" height="900"></figure>
+  <article class="g two rev"><h3>收集簿：進度</h3><figure class="s7" style="--r:1.27"><img src="img/p_book_0102.jpg" alt="收集簿" width="1270" height="1000"></figure>
+    <div class="s5 txt"><p>還沒拿到的項目留下剪影與問號，讓人知道缺了什麼，但不透露內容。分頁標籤直接寫「70 / 198」，不必點進去才知道進度。</p><p>左邊是收集，右邊是收集換來的加成，把「為什麼要收集」放在同一個畫面。</p></div></article>
+  <article class="g two"><h3>角色屬性：查閱</h3><figure class="s5" style="--r:.706"><img src="img/p_stats.jpg" alt="角色屬性面板" width="640" height="906"></figure>
     <div class="s7 txt"><p>像帳冊一樣，名稱靠左、數值靠右，數值用粗體。眼睛沿著右緣往下掃，就能比完一整欄。</p><p>說明文字用次要色縮在數值下面，區段之間靠標題與留白分開，不再加框線。兩欄加起來三十多項，仍然能在一個畫面看完。</p></div></article>
 </section>
 
@@ -122,19 +123,19 @@
     <div class="s5 txt"><h4>物品過濾器</h4><p>勾選要顯示的稀有度與部位。</p><button type="button" class="play">播放</button></div></article>
   <h3 class="g grp">多個視窗同時打開</h3>
   <article class="g two clip rev"><figure class="s7" style="--r:1.778"><video src="demo/02_stash_bag_drag.mp4" poster="demo/poster/02_stash_bag_drag.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="倉庫＋背包的操作錄影"></video><img class="pp" src="demo/poster/02_stash_bag_drag.jpg" alt="倉庫＋背包畫面" width="1280" height="720"></figure>
-    <div class="s5 txt"><h4>倉庫＋背包</h4><p>點「倉庫」名牌，倉庫和背包一起打開。把裝備拖進倉庫，接著打開配裝方案。</p><button type="button" class="play">播放</button></div></article>
+    <div class="s5 txt"><h4>倉庫＋背包</h4><p>點「倉庫」名牌，倉庫和背包一起打開。把裝備拖進倉庫，接著打開配裝方案。金幣與材料由所有角色共用，倉庫有 10 頁。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip"><figure class="s7" style="--r:1.778"><video src="demo/18_loadout.mp4" poster="demo/poster/18_loadout.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="配裝方案的操作錄影"></video><img class="pp" src="demo/poster/18_loadout.jpg" alt="配裝方案畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>配裝方案</h4><p>切換方案 1 和 2，查看哪幾件缺少或還放在倉庫，再回到倉庫。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip rev"><figure class="s7" style="--r:1.778"><video src="demo/03_vendor_bag.mp4" poster="demo/poster/03_vendor_bag.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="商人＋背包的操作錄影"></video><img class="pp" src="demo/poster/03_vendor_bag.jpg" alt="商人＋背包畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>商人＋背包</h4><p>看商品的比較提示，買一件裝備，再買命燈油。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip"><figure class="s7" style="--r:1.778"><video src="demo/04_smith_bag.mp4" poster="demo/poster/04_smith_bag.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="鐵匠＋背包的操作錄影"></video><img class="pp" src="demo/poster/04_smith_bag.jpg" alt="鐵匠＋背包畫面" width="1280" height="720"></figure>
-    <div class="s5 txt"><h4>鐵匠＋背包</h4><p>選一件裝備，連續強化三次，然後上鎖。</p><button type="button" class="play">播放</button></div></article>
+    <div class="s5 txt"><h4>鐵匠＋背包</h4><p>選一件裝備，連續強化三次，然後上鎖。拆解與自動拆解的開關也在這裡。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip rev"><figure class="s7" style="--r:1.778"><video src="demo/05_gems_socket.mp4" poster="demo/poster/05_gems_socket.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="珠寶匠：寶石的操作錄影"></video><img class="pp" src="demo/poster/05_gems_socket.jpg" alt="珠寶匠：寶石畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>珠寶匠：寶石</h4><p>選寶石，看它在各部位的效果；鑲進護甲的孔，再把三顆合成一顆。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip"><figure class="s7" style="--r:1.778"><video src="demo/06_iron_seals.mp4" poster="demo/poster/06_iron_seals.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="珠寶匠：鐵印分頁的操作錄影"></video><img class="pp" src="demo/poster/06_iron_seals.jpg" alt="珠寶匠：鐵印分頁畫面" width="1280" height="720"></figure>
-    <div class="s5 txt"><h4>珠寶匠：鐵印分頁</h4><p>看鐵印說明，切換分類，依品階排序。</p><button type="button" class="play">播放</button></div></article>
+    <div class="s5 txt"><h4>珠寶匠：鐵印分頁</h4><p>看鐵印說明，切換分類。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip rev"><figure class="s7" style="--r:1.778"><video src="demo/17_cube.mp4" poster="demo/poster/17_cube.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="萃取方塊＋背包的操作錄影"></video><img class="pp" src="demo/poster/17_cube.jpg" alt="萃取方塊＋背包畫面" width="1280" height="720"></figure>
-    <div class="s5 txt"><h4>萃取方塊＋背包</h4><p>萃取背包裡新拿到的傳奇裝備，再選擇要套用哪一個傳奇之力。</p><button type="button" class="play">播放</button></div></article>
+    <div class="s5 txt"><h4>萃取方塊＋背包</h4><p>萃取背包裡新拿到的傳奇裝備，再選擇要套用哪一個傳奇之力。萃取不花材料，拆解統一到鐵匠處理。</p><button type="button" class="play">播放</button></div></article>
   <h3 class="g grp">技能與天賦盤</h3>
   <article class="g two clip"><figure class="s7" style="--r:1.778"><video src="demo/07_skills_variants.mp4" poster="demo/poster/07_skills_variants.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="技能面板的操作錄影"></video><img class="pp" src="demo/poster/07_skills_variants.jpg" alt="技能面板畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>技能面板</h4><p>按 K 打開。選技能、換專精變種，再切到被動與光環分頁。</p><button type="button" class="play">播放</button></div></article>
@@ -142,17 +143,17 @@
     <div class="s5 txt"><h4>守夜盤</h4><p>用滾輪放大、拖曳移動。指著節點會先預覽整條路徑，點選加入，按「確認」才花點數。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip"><figure class="s7" style="--r:1.778"><video src="demo/09_loot_disk.mp4" poster="demo/poster/09_loot_disk.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="掉落盤的操作錄影"></video><img class="pp" src="demo/poster/09_loot_disk.jpg" alt="掉落盤畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>掉落盤</h4><p>放大、拖曳，先看要花多少金幣與碎片；確認後封印破開。</p><button type="button" class="play">播放</button></div></article>
-  <h3 class="g grp">帳冊、地圖與設定</h3>
+  <h3 class="g grp">收集簿、地圖與設定</h3>
   <article class="g two clip rev"><figure class="s7" style="--r:1.778"><video src="demo/10_ledger_book.mp4" poster="demo/poster/10_ledger_book.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="收集簿的操作錄影"></video><img class="pp" src="demo/poster/10_ledger_book.jpg" alt="收集簿畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>收集簿</h4><p>切換套裝、鐵印、共鳴與傳奇分頁，捲動清單，查看還沒收集到的項目提示。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip"><figure class="s7" style="--r:1.778"><video src="demo/11_world_map.mp4" poster="demo/poster/11_world_map.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="世界地圖的操作錄影"></video><img class="pp" src="demo/poster/11_world_map.jpg" alt="世界地圖畫面" width="1280" height="720"></figure>
-    <div class="s5 txt"><h4>世界地圖</h4><p>切換第一章到第四章的分頁，滑過區域看說明；點區域可以傳送。</p><button type="button" class="play">播放</button></div></article>
+    <div class="s5 txt"><h4>世界地圖</h4><p>切換第一章到第四章的分頁，滑過區域看說明；已開啟傳送點的區域，點一下就能傳送。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip rev sm"><figure class="s7" style="--r:1.778"><video src="demo/15_area_map.mp4" poster="demo/poster/15_area_map.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="本區地圖的操作錄影"></video><img class="pp" src="demo/poster/15_area_map.jpg" alt="本區地圖畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>本區地圖</h4><p>按 N 打開，附圖例。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip"><figure class="s7" style="--r:1.778"><video src="demo/12_rift_select.mp4" poster="demo/poster/12_rift_select.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="深淵入口的操作錄影"></video><img class="pp" src="demo/poster/12_rift_select.jpg" alt="深淵入口畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>深淵入口</h4><p>調整層數、勾選深淵印記，獎勵與難度跟著即時變化。</p><button type="button" class="play">播放</button></div></article>
   <article class="g two clip rev"><figure class="s7" style="--r:1.778"><video src="demo/13_esc_settings.mp4" poster="demo/poster/13_esc_settings.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="暫停選單與遊戲設定的操作錄影"></video><img class="pp" src="demo/poster/13_esc_settings.jpg" alt="暫停選單與遊戲設定畫面" width="1280" height="720"></figure>
-    <div class="s5 txt"><h4>暫停選單與遊戲設定</h4><p>按 ESC 進入。依序看音效、介面、按鍵分頁，並切換傳送門出口要去下一區，還是本區重刷。</p><button type="button" class="play">播放</button></div></article>
+    <div class="s5 txt"><h4>暫停選單與遊戲設定</h4><p>按 ESC 進入。依序看音效、介面、按鍵分頁，並切換通關後的出口要通往下一區，還是回到本區重刷。</p><button type="button" class="play">播放</button></div></article>
   <h3 class="g grp">其他</h3>
   <article class="g two clip sm"><figure class="s7" style="--r:1.778"><video src="demo/16_achievements.mp4" poster="demo/poster/16_achievements.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="成就的操作錄影"></video><img class="pp" src="demo/poster/16_achievements.jpg" alt="成就畫面" width="1280" height="720"></figure>
     <div class="s5 txt"><h4>成就</h4><p>捲動瀏覽成就清單。</p><button type="button" class="play">播放</button></div></article>
@@ -163,19 +164,19 @@
 <section id="flow">
   <div class="g head"><h2>操作流程：撿到有孔的裝備之後</h2><p>「鐵印」是遊戲的核心系統，第一次遇到的人一定不懂。流程的目標是先讓他做一次，再讓他理解。</p></div>
   <ol class="g steps">
-    <li class="s4"><h3>提示卡帶做一次</h3><figure style="--r:2"><img src="img/flow_card.jpg" alt="第一枚鐵印提示卡" width="430" height="215"></figure><p>第一次拿到鐵印時右側出現小卡。主要動作「換上並嵌入」比「稍後」寬一倍，按一下就完成。卡片放在右側，不擋中央。</p></li>
-    <li class="s4"><h3>裝備自己說明</h3><figure style="--r:1.268"><img src="img/flow_tip.jpg" alt="裝備說明框寫出空孔" width="520" height="410"></figure><p>說明框寫「空孔，可放寶石或鐵印」。底線文字可以再查；按住 Alt 能固定說明框，滑鼠才移得過去。</p></li>
-    <li class="s4"><h3>到珠寶匠細調</h3><figure style="--r:1.302"><img src="img/p_seals.jpg" alt="珠寶匠的鐵印分頁" width="1250" height="960"></figure><p>左邊是鐵印袋，右邊是身上的裝備。每件裝備同一列放嵌入、拆下、封蠟、重置，不用來回切換。底部寫出生效中的組合。</p></li>
+    <li class="s4"><h3>提示卡帶做一次</h3><figure style="--r:2"><img src="img/flow_card_0102.jpg" alt="第一枚鐵印提示卡" width="430" height="215"></figure><p>第一次拿到鐵印時右側出現小卡。主要動作「嵌入」比「稍後」寬一倍，按一下就嵌好，接著框出背包鈕，提示把武器換上。卡片放在右側，不擋中央。</p></li>
+    <li class="s4"><h3>裝備自己說明</h3><figure style="--r:1.268"><img src="img/flow_tip_0102.jpg" alt="裝備說明框寫出空孔" width="520" height="410"></figure><p>說明框寫「空孔，可放寶石或鐵印」。底線文字可以再查；按住 Alt 能固定說明框，滑鼠才移得過去。</p></li>
+    <li class="s4"><h3>到珠寶匠細調</h3><figure style="--r:1.302"><img src="img/p_seals_0102.jpg" alt="珠寶匠的鐵印分頁" width="1250" height="960"></figure><p>左邊是鐵印袋，右邊是身上的裝備。每件裝備同一列放嵌入、拆下、封蠟、解除封蠟，不用來回切換。拆下的鐵印會消失，所以要按兩次才算。底部寫出生效中的共鳴。</p></li>
   </ol>
-  <div class="g fb"><div class="s3"><h3>回饋</h3></div><p class="s3"><b>按了有反應</b>按鈕亮金線；技能格縮小再彈回。</p><p class="s3"><b>不能按有原因</b>金額不足時數字變紅，守夜盤直接寫「超出預算」。</p><p class="s3"><b>貴重的先問</b>出售或分解貴重裝備前會再確認；重置守夜盤要按住，不是點一下。</p></div>
+  <div class="g fb"><div class="s3"><h3>回饋</h3></div><p class="s3"><b>按了有反應</b>按鈕亮金線；技能格縮小再彈回。</p><p class="s3"><b>不能按有原因</b>金額不足時數字變紅，守夜盤直接寫「超出預算」。</p><p class="s3"><b>貴重的先問</b>出售或拆解貴重裝備前會再確認；重置守夜盤要按住，不是點一下。</p></div>
 </section>
 
 <section id="versions">
-  <div class="g head"><h2>迭代：每一版都在修前一版</h2><p>除了標明「示意圖」的兩張，圖片都是當天留下的截圖、草稿或素材檔，沒有事後重做的「改前圖」。寫明「回饋」的是當時的意見，其餘是整理時回頭看的觀察。有標日期的是 2026 年 12 月。</p></div>
+  <div class="g head"><h2>迭代：從第一張草圖走到現在</h2><p>從登入到世界地圖這六個畫面，由左到右、由舊到新：最左邊是 11 月 2、3 日用 Gemini 產生的介面草圖，最右邊是現在的遊戲畫面。中間放當時留下的截圖、合成圖與素材檔，沒有留下畫面的階段只寫文字，不補畫。標明「示意」的是排版合成圖，或依當時文字重排的圖，不是遊戲截圖。寫明「回饋」的是當時的意見，其餘是整理時回頭看的觀察。日期是改動做進去的那一天，11、12 月是 2026 年，1 月是 2027 年。</p></div>
 
   <article class="ver"><h3>起點：聊天裡的回饋，再挑風格分批改</h3>
     <h4 class="chat">更早：在聊天裡的介面回饋</h4>
-    <p class="cap">這些多半沒有留下日期，也沒有當時的畫面，只整理文字。POE、Diablo IV 只是版面參考。</p>
+    <p class="cap">這些多半沒有留下日期，也沒有當時的畫面，只整理文字；6 張草圖有留下來，放在下面各畫面的最左邊。POE、Diablo IV 只是版面參考。</p>
     <ol class="chatlist">
       <li><b>草圖的版面問題</b>6 張介面草圖裡佔位文字沒清、面板互相遮擋、三種格子大小不一，還有紅色受傷方塊。 <span>→ 先訂共用的尺寸與色彩規則、格子統一 48px，受傷提示改成畫面邊緣暈影，邊框做成可拉伸的素材。</span></li>
       <li><b>裝備欄</b>我要求像 Diablo IV、POE 那樣裝備分列兩側，拖曳就能換。 <span>→ 做出裝備欄與拖曳換裝。</span></li>
@@ -200,55 +201,162 @@
     <figure style="--r:1.406"><img src="img/early_fonts.jpg" alt="示意圖：黑鐵底骨白字，標題宋體、介面黑體、敘事文楷，只有可按的按鈕是金色" width="900" height="640"><figcaption><b>風格 A 與字型分工</b>示意圖，依當時的文字描述重排，不是舊截圖；圖中文字是舉例。</figcaption></figure>
     <figure style="--r:1.406"><img src="img/early_ledger.jpg" alt="示意圖：裝備提示框頂端是稀有度色帶，數值粗體靠右，只有一顆金色按鈕" width="900" height="640"><figcaption><b>「鐵印帳冊」提案</b>示意圖，依提案規格重排，不是舊截圖；裝備名稱與數值是舉例。</figcaption></figure></div></article>
 
-  <article class="ver"><h3>主畫面</h3>
-    <figure class="strip"><img src="img/hud_v1.jpg" alt="第一版：紅藍圓球與整條金框" width="1858" height="150"><figcaption><b>留下最早的截圖，10 日</b>紅藍圓球加整條金框。橫跨整個畫面，看起來像別的遊戲，等級文字也壓到藥水格。</figcaption></figure>
-    <figure class="strip"><img src="img/hud_v2.jpg" alt="排版示意圖" width="1920" height="300"><figcaption><b>排版示意，24 日</b>回饋：技能列不必整條加框，命燈底座的斑駁黑鐵很適合當全部介面的材質。先用合成圖確認位置，再寫程式。</figcaption></figure>
-    <figure class="strip"><img src="img/hud_v3.jpg" alt="目前版本" width="1920" height="300"><figcaption><b>目前，30 日拍</b>燈有玻璃與油面，底座只到技能末端。小地圖因為回饋「偏小」，從 232 放大到 320。</figcaption></figure></article>
+  <article class="ver evo"><h3>登入畫面，後來變成標題畫面</h3>
+    <p class="cap"><b>登入拿掉了</b>草圖有帳號、密碼、伺服器和公告。第一版程式照著做出登入頁，只把重複的「立即登入」與「開始遊戲」合併成一顆。11 月中我決定：「不要做聯機了 單機遊戲 並且拿掉登入介面 變成開始遊戲」。當時的登入頁沒有留下截圖。</p>
+    <div class="cmp" style="--sum:5.434">
+    <figure style="--r:1.792"><img src="img/tl_login_1.jpg" alt="登入畫面草圖：左側公告、中間城堡線稿、右側帳號登入視窗" width="1600" height="893"><figcaption><b>草圖，11 月 3 日</b>公告、登入、選伺服器、開始遊戲同時出現，要看的東西散在畫面四周。</figcaption></figure>
+    <figure style="--r:1.777"><img src="img/title_v1.jpg" alt="標題底圖第一版：窗邊的人物與桌子" width="1100" height="619"><figcaption><b>底圖第一版</b>不再有登入，先試背景圖。人物與桌子都在右側，窗外很空。</figcaption></figure>
+    <figure style="--r:1.865"><img src="img/tl_title_now.jpg" alt="標題畫面現在的樣子：左側標誌與三顆按鈕，右側破牆與紅月" width="1600" height="858"><figcaption><b>現在，1 月 1 日改版</b>只剩開始、離開與語言三顆按鈕。左側暗處專門留給標誌與按鈕，破牆與紅月把視線帶到右邊。</figcaption></figure></div></article>
+
+  <article class="ver evo"><h3>選角畫面</h3>
+    <div class="cmp" style="--sum:5.319">
+    <figure style="--r:1.792"><img src="img/tl_sel_1.jpg" alt="選角畫面草圖：左側角色列表、中間戰士線稿、右側角色資訊" width="1600" height="893"><figcaption><b>草圖，11 月 3 日</b>左邊清單、中間角色、右邊資料。「創建時顯示」這種給製作者看的註記也留在畫面上，做成程式時改為只在創建時出現。</figcaption></figure>
+    <figure style="--r:1.75"><div class="quad"><img src="img/sel_v1_1.jpg" alt="大廳背景候選 1" width="548" height="314"><img src="img/sel_v1_2.jpg" alt="大廳背景候選 2" width="522" height="312"><img src="img/sel_v1_3.jpg" alt="大廳背景候選 3" width="548" height="312"><img src="img/sel_v1_4.jpg" alt="大廳背景候選 4" width="548" height="312"></div><figcaption><b>12 月 10 日</b>大廳背景候選圖。氣氛夠，但人物和清單還是要另外蓋兩塊面板。</figcaption></figure>
+    <figure style="--r:1.777"><img src="img/sel_v2.jpg" alt="有七個壁龕的墓室" width="1100" height="619"><figcaption><b>12 月 24 日，底圖</b>改成一排壁龕放蠟燭，一支蠟燭代表一個角色。太整齊，像樣品架。</figcaption></figure></div>
+    <div class="cmp" style="--sum:3.555">
+    <figure style="--r:1.777"><img src="img/sel_v3.jpg" alt="蠟燭散落的墓穴" width="1100" height="619"><figcaption><b>12 月 24 日，底圖</b>蠟燭散在骨堆、石棺與燭台上，場景有了故事，文字還沒有位置。</figcaption></figure>
+    <figure style="--r:1.778"><img src="img/tl_sel_now.jpg" alt="選角畫面現在的樣子：帳冊攤開在前方，角色站在墓穴中間" width="1600" height="900"><figcaption><b>現在，12 月 24 日定案</b>草圖兩側的清單與資料，都寫進攤開的帳冊，一頁一人；右頁的紅蠟印就是「開始遊戲」。角色仍然站在中間，介面變成場景裡的東西。（圖中角色名單為測試資料）</figcaption></figure></div></article>
+
+  <article class="ver evo"><h3>主畫面</h3>
+    <p class="cap"><b>草圖到第一版</b>草圖頂端的五個空格原本留給增益，第二版因為看不出用途而移除，改成地圖名稱與剩餘怪物數。紅色受傷方塊改成畫面邊緣的暈影。</p>
+    <div class="cmp" style="--sum:5.347">
+    <figure style="--r:1.792"><img src="img/tl_hud_1.jpg" alt="主畫面草圖：左右兩顆紅藍圓球、整條底座、右上小地圖" width="1600" height="893"><figcaption><b>草圖，11 月 2 日</b>紅球在左、藍球在右，一條底座橫跨整個畫面。小地圖與目標放右上角，這個位置一直用到現在。</figcaption></figure>
+    <figure style="--r:1.778"><img src="img/tl_hud_mid.jpg" alt="主畫面排版示意：左下兩盞燈，技能列置中" width="1600" height="900"><figcaption><b>排版示意，12 月 24 日</b>回饋：技能列不必整條加框，命燈底座的斑駁黑鐵很適合當全部介面的材質。先用合成圖確認位置，再寫程式。</figcaption></figure>
+    <figure style="--r:1.778"><img src="img/tl_hud_now.jpg" alt="主畫面現在的樣子" width="1600" height="900"><figcaption><b>現在，1 月 1 日改版</b>圓球在 12 月 25 日換成兩盞油燈，並排在左下。小地圖因為回饋「偏小」，從 232 放大到 320。右下在 1 月 1 日增加到九顆功能鈕，都標出按鍵。</figcaption></figure></div>
+    <figure class="strip"><img src="img/hud_v1.jpg" alt="第一版的底部操作列：紅藍圓球與整條金框" width="1858" height="130"><figcaption><b>第一版，12 月 10 日以前</b>只留下底部這一條截圖：仍是草圖的左右圓球，加上整條金框。看起來像別的遊戲，等級文字也壓到藥水格。</figcaption></figure></article>
+
+  <article class="ver evo"><h3>倉庫與背包</h3>
+    <p class="cap"><b>中間改過的事</b>第一版把大小不一的格子統一成 48。之後我要求裝備分列兩側、拖曳就能換，又因為格子「邊框太厚了」換成比較寬敞的貼圖。這幾步沒有留下畫面。</p>
+    <div class="cmp" style="--sum:5.347">
+    <figure style="--r:1.792"><img src="img/tl_bag_1.jpg" alt="倉庫與背包草圖：左側倉庫、右側背包，背包疊在小地圖上" width="1600" height="893"><figcaption><b>草圖，11 月 2 日</b>倉庫在左、背包在右，倉庫 10 × 9 格、背包 8 × 5 格，都沿用到現在。背包直接蓋在小地圖和頂端那排格子上。</figcaption></figure>
+    <figure style="--r:1.778"><img src="img/tl_bag_mid.jpg" alt="換框前的倉庫與背包：按鈕是亮金框" width="1280" height="720"><figcaption><b>12 月 25 日改版</b>視窗外框換成黑鐵，按鈕還是亮金框。倉庫保留草圖的貨幣、材料分頁與 5 個物品頁；裝備整格染上稀有度的顏色。</figcaption></figure>
+    <figure style="--r:1.778"><img src="img/tl_bag_now.jpg" alt="倉庫與背包現在的樣子" width="1600" height="900"><figcaption><b>現在，1 月 1 日改版</b>按鈕在 12 月 29 日換成暗鐵。貨幣、材料分頁拿掉，材料集中在中間一欄；物品頁增加到 10 頁。稀有度改成格子左上角的小記號，看得清楚圖示。</figcaption></figure></div></article>
+
+  <article class="ver evo"><h3>技能與專精</h3>
+    <p class="cap"><b>從圖形改成清單</b>草圖把技能畫成一棵樹，專精畫成圓盤。進到程式後，技能改成可以點選看說明的技能表；專精先是每職業六個，後來變成每個技能三種變種。我看過其中一版，說「這樣排列真的很醜」，要求重新排列。</p>
+    <div class="cmp" style="--sum:5.347">
+    <figure style="--r:1.792"><img src="img/tl_skill_1.jpg" alt="裝備欄、技能與專精草圖：左側裝備欄，右側技能樹與專精圓盤" width="1600" height="893"><figcaption><b>草圖，11 月 2 日</b>裝備在左，技能樹與專精在右，中間虛線框留給戰場。節點只有形狀，看不出每一格是什麼。</figcaption></figure>
+    <figure style="--r:1.778"><img src="img/tl_skill_mid.jpg" alt="換框前的技能面板：每一列都是亮金框" width="1280" height="720"><figcaption><b>12 月 25 日改版</b>左邊清單、右上說明、右下三張變種卡。每一列都鑲亮金框，小字壓到框線。</figcaption></figure>
+    <figure style="--r:1.778"><img src="img/tl_skill_now.jpg" alt="技能面板現在的樣子" width="1600" height="900"><figcaption><b>現在，12 月 29 日改版</b>排法不變，框線退到暗處，小字不再壓線，選中的那一招最明顯。變種的花費與操作也寫成完整句子。</figcaption></figure></div></article>
+
+  <article class="ver evo"><h3>世界地圖</h3>
+    <div class="cmp" style="--sum:3.966">
+    <figure style="--r:1.792"><img src="img/tl_map_1.jpg" alt="世界地圖草圖：線稿地形，虛線從城鎮連到要塞" width="1600" height="893"><figcaption><b>草圖，11 月 2 日</b>上方切換章節，虛線把城鎮與五個地區連起來。這兩個做法都留到現在。</figcaption></figure>
+    <figure style="--r:2.174"><img src="img/tl_map_2.jpg" alt="程式繪製的世界地圖底圖：俯瞰地形與小圖示" width="1600" height="736"><figcaption><b>地圖底圖，11 月 22 日</b>用程式畫的俯瞰地形，有河流、墓地、湖中神殿與熔岩。圖示很小，地點不顯眼。（素材檔，地名由遊戲另外疊上）</figcaption></figure></div>
+    <div class="cmp" style="--sum:4.285">
+    <figure style="--r:2.400"><img src="img/tl_map_3.jpg" alt="重畫的第一章底圖：幾個地標散在荒野上" width="1536" height="640"><figcaption><b>地圖底圖，12 月 14 日</b>改成站在高處往下看，每個地名都有對應的地標。地標像各自貼上去的，中間沒有路相連。（素材檔）</figcaption></figure>
+    <figure style="--r:1.885"><img src="img/tl_map_now.jpg" alt="世界地圖現在的樣子：一條路串起城鎮、石門、墓地、神殿、牢獄與要塞" width="1600" height="849"><figcaption><b>現在，12 月 17 日改版</b>一條明顯的路依序串起各區，虛線與地點對得上。部分地名也改了，例如「新崔斯特姆」改為「特霍姆」。</figcaption></figure></div></article>
 
   <article class="ver g"><h3 class="s12">視窗框</h3>
     <div class="cmp" style="--sum:1.933">
-    <figure style="--r:0.955"><img src="img/panel_v1.jpg" alt="章節獎勵面板舊版" width="745" height="780"><figcaption><b>13 日</b>外框、按鈕、清單、內框全部鑲亮金邊，主要按鈕反而不明顯。</figcaption></figure>
-    <figure style="--r:0.978"><img src="img/panel_v2.jpg" alt="章節獎勵面板新版" width="870" height="890"><figcaption><b>29 日拍</b>同一個面板。外框先換成鏽黑鐵，29 日再把按鈕與欄位一起換掉，同一個視窗不再有兩種金屬。清單變密，放得下九個項目。</figcaption></figure></div></article>
+    <figure style="--r:0.955"><img src="img/panel_v1.jpg" alt="章節獎勵面板舊版" width="745" height="780"><figcaption><b>改版前</b>外框、按鈕、清單、內框全部鑲亮金邊，主要按鈕反而不明顯。</figcaption></figure>
+    <figure style="--r:1.061"><img src="img/panel_v2.jpg" alt="章節獎勵面板新版" width="876" height="826"><figcaption><b>12 月 29 日</b>同一個面板。外框在 12 月 25 日先換成鏽黑鐵，12 月 29 日再把按鈕與欄位一起換掉，同一個視窗不再有兩種金屬。清單變密，放得下九個項目。</figcaption></figure></div></article>
+
+  <article class="ver g"><h3 class="s12">天賦盤</h3>
+    <div class="cmp" style="--sum:3.135">
+    <figure style="--r:1.481"><img src="img/disk_v1.jpg" alt="舊版暗黑盤" width="1300" height="878"><figcaption><b>改版前，「暗黑盤」</b>線與點漂在黑底上，點一下就直接生效。右欄沒指到節點時是空的。</figcaption></figure>
+    <figure style="--r:1.639"><img src="img/p_disk.jpg" alt="新版守夜盤" width="1672" height="1020"><figcaption><b>12 月 29 日，「守夜盤」</b>有了主題與進度感，加上搜尋、篩選與縮放，點法改成先點選再確認。中間在網頁試作過手勢操作，後來改掉，沒有進遊戲。</figcaption></figure></div></article>
+
+  <article class="ver g"><h3 class="s12">角色屬性</h3>
+    <div class="cmp" style="--sum:1.608">
+    <figure style="--r:0.875"><img src="img/stats_v1.jpg" alt="舊版屬性面板" width="700" height="800"><figcaption><b>改版前</b>名稱和數值連成一串，每行長度不同，要逐行讀。標題都是金色。</figcaption></figure>
+    <figure style="--r:0.706"><img src="img/p_stats.jpg" alt="新版屬性面板" width="640" height="906"><figcaption><b>12 月 10 日</b>同一批資料改成帳冊排法，數值對齊右緣。這個排法後來也用在鐵匠、收集簿與獎勵面板。</figcaption></figure></div></article>
 
   <article class="ver"><h3>深淵印記圖示</h3>
-    <figure class="strip"><img src="img/seal_draft.jpg" alt="印記草稿" width="900" height="150"><figcaption><b>草稿，10 日</b>AI 直接生圖。白底、灰底混在一起，不能用。</figcaption></figure>
+    <figure class="strip"><img src="img/seal_draft.jpg" alt="印記草稿" width="1100" height="183"><figcaption><b>草稿，12 月 10 日</b>AI 直接生圖。白底、灰底混在一起，不能用。</figcaption></figure>
     <div class="cmp" style="--sum:9">
-    <figure style="--r:1"><div class="six"><img src="img/seal_0_1.jpg" alt="狂暴 舊" width="192" height="192"><img src="img/seal_1_1.jpg" alt="堅韌 舊" width="192" height="192"><img src="img/seal_2_1.jpg" alt="精英 舊" width="192" height="192"><img src="img/seal_3_1.jpg" alt="禁油 舊" width="192" height="192"><img src="img/seal_4_1.jpg" alt="倉促 舊" width="192" height="192"><img src="img/seal_5_1.jpg" alt="天災 舊" width="192" height="192"></div><figcaption><b>第一版，10 日</b>單看都不錯，排在一起像六款遊戲的商標：有徽章、有照片感、有白邊貼紙。</figcaption></figure>
-    <figure style="--r:1"><div class="six"><img src="img/seal_0_2.jpg" alt="狂暴 新" width="192" height="192"><img src="img/seal_1_2.jpg" alt="堅韌 新" width="192" height="192"><img src="img/seal_2_2.jpg" alt="精英 新" width="192" height="192"><img src="img/seal_3_2.jpg" alt="禁油 新" width="192" height="192"><img src="img/seal_4_2.jpg" alt="倉促 新" width="192" height="192"><img src="img/seal_5_2.jpg" alt="天災 新" width="192" height="192"></div><figcaption><b>第二版，29 日</b>把全部美術排在一起檢查後重畫。同一個鐵框、一件鍛鐵物、一種燭火色，六顆成為一套。</figcaption></figure></div></article>
+    <figure style="--r:1"><div class="six"><img src="img/seal_0_1.jpg" alt="狂暴 舊" width="192" height="192"><img src="img/seal_1_1.jpg" alt="堅韌 舊" width="192" height="192"><img src="img/seal_2_1.jpg" alt="精英 舊" width="192" height="192"><img src="img/seal_3_1.jpg" alt="禁油 舊" width="192" height="192"><img src="img/seal_4_1.jpg" alt="倉促 舊" width="192" height="192"><img src="img/seal_5_1.jpg" alt="天災 舊" width="192" height="192"></div><figcaption><b>第一版，12 月 10 日</b>單看都不錯，排在一起像六款遊戲的商標：有徽章、有照片感、有白邊貼紙。</figcaption></figure>
+    <figure style="--r:1"><div class="six"><img src="img/seal_0_2.jpg" alt="狂暴 新" width="192" height="192"><img src="img/seal_1_2.jpg" alt="堅韌 新" width="192" height="192"><img src="img/seal_2_2.jpg" alt="精英 新" width="192" height="192"><img src="img/seal_3_2.jpg" alt="禁油 新" width="192" height="192"><img src="img/seal_4_2.jpg" alt="倉促 新" width="192" height="192"><img src="img/seal_5_2.jpg" alt="天災 新" width="192" height="192"></div><figcaption><b>第二版，12 月 29 日</b>把全部美術排在一起檢查後重畫。同一個鐵框、一件鍛鐵物、一種燭火色，六顆成為一套。</figcaption></figure></div></article>
 
   <article class="ver"><h3>技能圖示</h3>
     <div class="cmp" style="--sum:9">
     <figure style="--r:1"><div class="five"><img src="img/ic_w_cleave_1.jpg" alt="碎顱斬 舊" width="192" height="192"><img src="img/ic_w_quake_1.jpg" alt="震地猛擊 舊" width="192" height="192"><img src="img/ic_w_ult_1.jpg" alt="諸神之怒 舊" width="192" height="192"><img src="img/ic_m_fire_1.jpg" alt="火球 舊" width="192" height="192"><img src="img/ic_m_chain_1.jpg" alt="連鎖閃電 舊" width="192" height="192"></div><figcaption><b>第一版</b>幾何圖形。縮小後認得出，但沒有重量。</figcaption></figure>
-    <figure style="--r:1"><div class="five"><img src="img/ic_w_cleave_2.jpg" alt="碎顱斬 新" width="192" height="192"><img src="img/ic_w_quake_2.jpg" alt="震地猛擊 新" width="192" height="192"><img src="img/ic_w_ult_2.jpg" alt="諸神之怒 新" width="192" height="192"><img src="img/ic_m_fire_2.jpg" alt="火球 新" width="192" height="192"><img src="img/ic_m_chain_2.jpg" alt="連鎖閃電 新" width="192" height="192"></div><figcaption><b>第二版，10 日</b>中間試過畫靜態武器，被退回：「方向錯」。定案的方向是畫技能放出來的瞬間，並保留舊圖的構圖，熟悉的人不用重新記。</figcaption></figure></div></article>
+    <figure style="--r:1"><div class="five"><img src="img/ic_w_cleave_2.jpg" alt="碎顱斬 新" width="192" height="192"><img src="img/ic_w_quake_2.jpg" alt="震地猛擊 新" width="192" height="192"><img src="img/ic_w_ult_2.jpg" alt="諸神之怒 新" width="192" height="192"><img src="img/ic_m_fire_2.jpg" alt="火球 新" width="192" height="192"><img src="img/ic_m_chain_2.jpg" alt="連鎖閃電 新" width="192" height="192"></div><figcaption><b>第二版，12 月 10 日</b>中間試過畫靜態武器，被退回：「方向錯」。定案的方向是畫技能放出來的瞬間，並保留舊圖的構圖，熟悉的人不用重新記。</figcaption></figure></div></article>
+</section>
 
-  <article class="ver g"><h3 class="s12">角色屬性</h3>
-    <div class="cmp" style="--sum:1.608">
-    <figure style="--r:0.875"><img src="img/stats_v1.jpg" alt="舊版屬性面板" width="700" height="800"><figcaption><b>10 日</b>名稱和數值連成一串，每行長度不同，要逐行讀。標題都是金色。</figcaption></figure>
-    <figure style="--r:0.733"><img src="img/p_stats.jpg" alt="新版屬性面板" width="660" height="900"><figcaption><b>30 日拍</b>同一批資料改成帳冊排法，數值對齊右緣。這個排法後來也用在鐵匠、收集簿與獎勵面板。</figcaption></figure></div></article>
+<section id="recent">
+  <div class="g head"><h2>近期改版：前後對比</h2>
+  <p>以下都是遊戲內畫面，每一組左右裁同一塊區域。標題後面是改動做進去的日期。</p></div>
 
-  <article class="ver g"><h3 class="s12">天賦盤</h3>
-    <div class="cmp" style="--sum:3.135">
-    <figure style="--r:1.481"><img src="img/disk_v1.jpg" alt="舊版暗黑盤" width="1300" height="878"><figcaption><b>10 日，「暗黑盤」</b>線與點漂在黑底上，點一下就直接生效。右欄沒指到節點時是空的。</figcaption></figure>
-    <figure style="--r:1.654"><img src="img/p_disk.jpg" alt="新版守夜盤" width="1720" height="1040"><figcaption><b>30 日拍，「守夜盤」</b>有了主題與進度感，加上搜尋、篩選與縮放，點法改成先點選再確認。中間在網頁試作過手勢操作，後來改掉，沒有進遊戲。</figcaption></figure></div></article>
+  <article class="ver g"><h3 class="s12">稀有度：從整格底色到左上角封蠟章<small class="when">1 月 1 日</small></h3>
+    <p class="sub">整格塗色時，顏色蓋過了裝備本身。現在格子維持深色，稀有度收進左上角一顆鐵爪扣住的小封蠟章，顏色和中間的形狀一起分辨：傳奇是橘色三角、稀有是黃色方塊。許多傳奇裝備也換上自己的新圖示。</p>
+    <div class="cmp ba" style="--sum:6.276;--w:942px">
+      <figure style="--r:3.138"><img src="img/ba_rarity_1.jpg" alt="舊版物品格，格子底色是橘、黃、藍" width="455" height="145"><figcaption><b>改前</b>稀有度靠整格底色，六頂頭盔長得一樣。</figcaption></figure>
+      <figure style="--r:3.138"><img src="img/ba_rarity_2.jpg" alt="新版物品格，左上角有小封蠟章" width="455" height="145"><figcaption><b>改後</b>底色拿掉，角落的封蠟章標出稀有度，頭盔各有外形。</figcaption></figure>
+    </div></article>
 
-  <article class="ver g"><h3 class="s12">標題畫面</h3>
-    <div class="cmp" style="--sum:3.554">
-    <figure style="--r:1.777"><img src="img/title_v1.jpg" alt="標題底圖第一版" width="1100" height="619"><figcaption><b>底圖第一版</b>人物與桌子都在右側，窗外很空。</figcaption></figure>
-    <figure style="--r:1.777"><img src="img/title_v2.jpg" alt="標題畫面目前版本" width="1400" height="788"><figcaption><b>目前</b>左側暗處專門留給標誌與按鈕，破牆與紅月把視線帶到右邊。文字不必加底板也讀得到。</figcaption></figure></div></article>
+  <article class="ver g"><h3 class="s12">鐵印袋：看圖就知道是哪一種<small class="when">12 月 31 日、1 月 1 日</small></h3>
+    <p class="sub">舊版的鐵印是線條相近的圓環，很難分辨。48 種鐵印全部換上新圖，袋子也改成固定格位，不再限制數量。</p>
+    <div class="cmp ba" style="--sum:1.890;--w:992px">
+      <figure style="--r:0.945"><img src="img/ba_seals_1.jpg" alt="舊版鐵印袋，圖示是顏色不同的圓環" width="480" height="508"><figcaption><b>改前</b>最多放 60 枚，一枚佔一格。</figcaption></figure>
+      <figure style="--r:0.945"><img src="img/ba_seals_2.jpg" alt="新版鐵印袋，每種鐵印有自己的圖案、名稱與數量" width="480" height="508"><figcaption><b>改後</b>一種一欄、一階一列，欄頂寫名稱，格子右上寫數量，沒有的留暗格。</figcaption></figure>
+    </div></article>
 
-  <article class="ver g"><h3 class="s12">選角畫面</h3>
-    <div class="cmp" style="--sum:3.527">
-    <figure style="--r:1.75"><div class="quad"><img src="img/sel_v1_1.jpg" alt="大廳背景候選 1" width="548" height="314"><img src="img/sel_v1_2.jpg" alt="大廳背景候選 2" width="522" height="312"><img src="img/sel_v1_3.jpg" alt="大廳背景候選 3" width="548" height="313"><img src="img/sel_v1_4.jpg" alt="大廳背景候選 4" width="548" height="313"></div><figcaption><b>10 日</b>大廳背景候選圖。氣氛夠，但人物和清單要另外蓋兩塊面板。</figcaption></figure>
-    <figure style="--r:1.777"><img src="img/sel_v2.jpg" alt="有七個壁龕的墓室" width="1100" height="619"><figcaption><b>24 日</b>改成一排壁龕放蠟燭，一支蠟燭代表一個角色。太整齊，像樣品架。</figcaption></figure></div>
-    <div class="cmp" style="--sum:3.555">
-    <figure style="--r:1.777"><img src="img/sel_v3.jpg" alt="蠟燭散落的墓穴" width="1100" height="619"><figcaption><b>24 日</b>蠟燭散在骨堆、石棺與燭台上，場景有了故事，文字還沒有位置。</figcaption></figure>
-    <figure style="--r:1.778"><img src="img/sel_v4.jpg" alt="選角畫面定案：帳冊攤開在前方" width="1600" height="900"><figcaption><b>定案</b>把角色資料寫在攤開的帳冊上，一頁一人；紅蠟印就是「開始遊戲」，刪除角色叫「劃掉名字」。介面變成場景裡的東西，不再是蓋在圖上的面板。（圖中角色名單為測試資料）</figcaption></figure></div></article>
+  <article class="ver g"><h3 class="s12">寶石袋：數字旁邊看得到寶石<small class="when">1 月 1 日</small></h3>
+    <p class="sub">格子裡原本只有「×4」，要對照左邊的名稱和上面的品階。現在直接看得到寶石的顏色與切工。</p>
+    <div class="cmp ba" style="--sum:2.658;--w:872px">
+      <figure style="--r:1.329"><img src="img/ba_gems_1.jpg" alt="舊版寶石袋，格子裡只有數量" width="420" height="316"><figcaption><b>改前</b>只有數量。</figcaption></figure>
+      <figure style="--r:1.329"><img src="img/ba_gems_2.jpg" alt="新版寶石袋，格子裡是寶石圖示加數量" width="420" height="316"><figcaption><b>改後</b>圖示加數量，品階不同，切工也不同。</figcaption></figure>
+    </div></article>
+
+  <article class="ver g"><h3 class="s12">倉庫：分頁變單純<small class="when">12 月 31 日</small></h3>
+    <p class="sub">金幣與材料改成所有角色共用，不必再存進取出，兩個分頁就拿掉了；物品頁增加到 10 頁。</p>
+    <div class="cmp ba" style="--sum:5.563;--w:872px">
+      <figure style="--r:2.781"><img src="img/ba_stash_1.jpg" alt="舊版倉庫分頁：倉庫、貨幣、材料、遺落箱" width="420" height="151"><figcaption><b>改前</b>四個分類，物品頁 5 頁。</figcaption></figure>
+      <figure style="--r:2.781"><img src="img/ba_stash_2.jpg" alt="新版倉庫分頁：倉庫、遺落箱" width="420" height="151"><figcaption><b>改後</b>兩個分類，物品頁 10 頁。</figcaption></figure>
+    </div></article>
+
+  <article class="ver g"><h3 class="s12">遺落箱：一鍵領取與存倉<small class="when">1 月 1 日</small></h3>
+    <p class="sub">拆解統一交給鐵匠，遺落箱只負責把東西拿回來：放進背包，或直接送進倉庫。</p>
+    <div class="cmp ba" style="--sum:1.573;--w:872px">
+      <figure style="--r:0.787"><img src="img/ba_lost_1.jpg" alt="舊版遺落箱，按鈕是全部取回與確認拆解" width="420" height="534"><figcaption><b>改前</b>右鍵可以拆解，另有拆解按鈕（圖中是按下後的確認狀態）。</figcaption></figure>
+      <figure style="--r:0.787"><img src="img/ba_lost_2.jpg" alt="新版遺落箱，按鈕是一鍵領取與一鍵存倉" width="420" height="534"><figcaption><b>改後</b>只剩「一鍵領取」與「一鍵存倉」。</figcaption></figure>
+    </div></article>
+
+  <article class="ver g"><h3 class="s12">右下功能鈕：常用面板都點得到<small class="when">1 月 1 日</small></h3>
+    <p class="sub">新增角色、技能、守夜盤、掉落盤、成就五顆按鈕，每顆標出對應的按鍵。分兩排靠著右下角，不往畫面中央長。</p>
+    <div class="cmp ba" style="--sum:4.255;--w:832px">
+      <figure style="--r:2.128"><img src="img/ba_keys_1.jpg" alt="舊版右下角四顆功能鈕" width="400" height="188"><figcaption><b>改前</b>背包、收集簿、地圖、系統。</figcaption></figure>
+      <figure style="--r:2.128"><img src="img/ba_keys_2.jpg" alt="新版右下角九顆功能鈕分兩排" width="400" height="188"><figcaption><b>改後</b>九顆，排成兩排。</figcaption></figure>
+    </div></article>
+
+  <article class="ver g"><h3 class="s12">封面：語言按鈕<small class="when">1 月 1 日</small></h3>
+    <p class="sub">遊戲新增英文版。第一次開啟時跟著電腦的語言，封面按一下就能切換。</p>
+    <div class="cmp ba" style="--sum:2.570;--w:1264px">
+      <figure style="--r:0.857"><img src="img/ba_title_1.jpg" alt="舊版封面只有開始遊戲與離開遊戲" width="400" height="467"><figcaption><b>改前</b>兩顆按鈕。</figcaption></figure>
+      <figure style="--r:0.857"><img src="img/ba_title_2.jpg" alt="新版封面多一顆 English 按鈕" width="400" height="467"><figcaption><b>改後</b>多一顆語言按鈕，排在最下面，不搶「開始遊戲」。</figcaption></figure>
+      <figure style="--r:0.857"><img src="img/ba_title_3.jpg" alt="英文版封面，按鈕是 Start Game、Quit Game、Traditional Chinese" width="400" height="467"><figcaption><b>英文版</b>按下後標誌與按鈕換成英文，原位置可以切回中文。</figcaption></figure>
+    </div></article>
+
+  <article class="ver g"><h3 class="s12">選角畫面：不限角色數，按鈕講白話<small class="when">12 月 31 日</small></h3>
+    <p class="sub">取消角色上限後，標題改寫總人數和目前頁數。刪除按鈕原本叫「劃掉名字」，改成一看就懂的「刪除角色」。七支蠟燭改成代表最強的七名角色，依深淵最高層、等級、最近遊玩排序，第一名放在石棺上。</p>
+    <div class="cmp ba" style="--sum:4.138;--w:992px">
+      <figure style="--r:2.069"><img src="img/ba_select_1.jpg" alt="舊版標題寫 8 / 8，按鈕寫劃掉名字" width="480" height="232"><figcaption><b>改前</b>上：標題列「8 / 8」；下：左下按鈕「劃掉名字」。</figcaption></figure>
+      <figure style="--r:2.069"><img src="img/ba_select_2.jpg" alt="新版標題寫共 8 名、第 1 / 5 頁，按鈕寫刪除角色" width="480" height="232"><figcaption><b>改後</b>上：標題列「共 8 名、第 1 / 5 頁」；下：左下按鈕「刪除角色」。</figcaption></figure>
+    </div></article>
+
+  <article class="ver g"><h3 class="s12">版本公告：在城鎮裡看改了什麼<small class="when">1 月 1 日</small></h3>
+    <p class="sub">每座城鎮多了一位傳告人。有新公告時頭上亮起印記，和對方說話就能看每一版的內容。</p>
+    <figure class="single" style="--w:800px"><img src="img/ba_notes.jpg" alt="版本公告面板，分新增、改動、修正三類" width="800" height="428"><figcaption><b>新增</b>上方三格分類寫出各有幾條，右邊可切換中文和英文；每條左邊是名稱，右邊是說明。</figcaption></figure></article>
+
+  <article class="ver g"><h3 class="s12">呈報帳冊：不用離開遊戲就能回報<small class="when">12 月 31 日</small></h3>
+    <p class="sub">回報問題原本要開瀏覽器。現在按 ESC 選「回報問題」就能在遊戲裡寫，版本、職業等級與地點、遊玩時數、作業系統會一起附上，送出前看得到。</p>
+    <figure class="single" style="--w:480px"><img src="img/ba_report.jpg" alt="呈報帳冊面板，有四種類型、內容欄與封蠟送出鈕" width="480" height="441"><figcaption><b>新增</b>先選類型再寫內容，按住封蠟才送出；也保留「改用網頁表單」。</figcaption></figure></article>
+
+  <article class="ver g"><h3 class="s12">其他介面調整</h3>
+    <ul class="misc">
+      <li><b>技能名上色（1 月 1 日）</b>傳奇裝備說明裡的技能名，本職業用青綠色，其他職業用灰黑色。</li>
+      <li><b>傷害數字合併（12 月 31 日）</b>同一隻怪在 0.5 秒內受到的傷害合成一個數字，可在設定裡關掉。</li>
+      <li><b>拆解集中到鐵匠（1 月 1 日）</b>萃取方塊拿掉拆解按鈕，只負責萃取；鐵匠面板多了「自動拆解」開關。</li>
+      <li><b>封蠟（1 月 1 日）</b>要按兩次才確定；原本的「重置」改名為「解除封蠟」。</li>
+      <li><b>稱號（12 月 31 日）</b>成就面板上方可以佩戴稱號，顯示在角色頭上和選角名冊。</li>
+    </ul></article>
 </section>
 
 </main>
 
-<footer class="g foot"><div class="s12"><h2>完成內容</h2><p>主畫面分區、字級與色彩規則、統一的鏽黑鐵框、五個面板的編排與鐵印的操作流程，都做進遊戲了。上面另有九組改版對照。</p></div>
-<div class="s12"><h2>分工</h2><p>需求、取捨與每一版的退件或核准由我決定。程式與排版實作，早期在 claude.ai 聊天裡由 Claude 完成，12 月 10 日起由 Claude Code 完成；介面底圖、鐵框與標題圖以 Gemini 生成，技能圖示以本機 ComfyUI 生成，再由程式裁切套用。介面文字使用思源黑體（SIL OFL 授權）。</p></div>
+<footer class="g foot"><div class="s12"><h2>完成內容</h2><p>主畫面分區、字級與色彩規則、統一的鏽黑鐵框、五個面板的編排與鐵印的操作流程，都做進遊戲了。上面另有十二組從草圖到現在的改版對照，以及近期改版的前後對比。</p></div>
+<div class="s12"><h2>分工</h2><p>需求、取捨與每一版的退件或核准由我決定。程式與排版實作，早期在 claude.ai 聊天裡由 Claude 完成，12 月 10 日起由 Claude Code 完成；最早的介面草圖、介面底圖、鐵框與標題圖以 Gemini 生成，技能圖示以本機 ComfyUI 生成，再由程式裁切套用。介面文字使用思源黑體（SIL OFL 授權）。</p></div>
 </footer>
 <dialog id="zoom" aria-label="放大原圖"><button type="button">關閉</button></dialog>
 <script>

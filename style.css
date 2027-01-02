@@ -79,7 +79,7 @@ figcaption b,.cap b{margin-right:.8em;color:var(--rust)}
 @media screen and (min-width:800px),print{
  .cover{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 var(--gap);align-items:center}
  .cover>.g .lead{margin-top:16px}.cover>figure{margin:0}
- .toc{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,1fr);gap:var(--gap)}.toc b{display:block}
+ .toc{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,1fr);gap:var(--gap)}.toc b{display:block}
  .two:not(.gold){display:flex;flex-wrap:wrap;gap:12px var(--gap);align-items:center;justify-content:center}
  .two:not(.gold)>*{margin-top:0;margin-bottom:0}.two>h3{width:100%}
  .two>figure{flex:none;width:min(58%,calc(var(--cap)*var(--r)))}
@@ -132,3 +132,15 @@ figcaption b,.cap b{margin-right:.8em;color:var(--rust)}
 .chatlist{columns:2;column-gap:var(--gap);padding-left:1.4em;margin-bottom:var(--gap);font-size:16px;line-height:1.7}.chatlist li{break-inside:avoid;margin-bottom:12px}.chatlist b{display:block}.chatlist span{display:block;color:var(--mid)}
 @media screen and (max-width:799px){.chatlist{columns:1}}
 @media print{.chatlist{font-size:9pt;line-height:1.45}.chatlist li{margin-bottom:2mm}}
+/* 演化對照：接在 style.css 最後面 */
+.ver>.cap+.cmp{margin-top:16px}.evo>.cmp+.cmp,.evo>.cmp+.strip{margin-top:28px}
+.evo .cmp>figure{position:relative}
+@media screen and (min-width:800px),print{.evo .cmp>figure+figure::before{content:"";position:absolute;left:calc(var(--gap)/-2 - 4px);top:0;margin-top:calc(100%/var(--r)/2 - 7px);border:7px solid transparent;border-left:9px solid var(--rust);border-right:0}}
+@media print{.evo .cmp{break-inside:avoid}}
+/* 近期改版對比：裁圖偏小，整組寬度收到兩張圖的原尺寸，圖說才對得齊 */
+.ver>.sub{max-width:42em;margin:0 0 16px}.ver.g>.sub+*{margin-top:0}
+.ba img,.single img{width:100%}
+@media screen and (min-width:800px),print{.cmp.ba{max-width:min(var(--w),calc(var(--cap)*var(--sum)))}}
+.single{max-width:var(--w);margin-inline:auto}
+.misc{padding-left:1.3em;max-width:46em}.misc li+li{margin-top:8px}.misc b{margin-right:.8em}
+.when{font:400 15px "UI Sans","UI Extra",sans-serif;color:var(--rust);margin-left:.8em;white-space:nowrap}
